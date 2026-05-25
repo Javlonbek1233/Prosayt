@@ -1,0 +1,85 @@
+:root {
+  color-scheme: dark;
+}
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 30%), radial-gradient(circle at bottom right, rgba(125, 211, 252, 0.15), transparent 25%), #020617;
+}
+#gradient-bg {
+  background: radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.22), transparent 18%), radial-gradient(circle at 90% 10%, rgba(14, 165, 233, 0.2), transparent 20%), radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.14), transparent 30%);
+  filter: blur(80px);
+}
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(18px);
+  padding: 1.75rem;
+  border-radius: 1.75rem;
+  transition: transform 0.35s ease, background 0.35s ease;
+}
+.glass-card:hover {
+  transform: translateY(-6px);
+  background: rgba(15, 23, 42, 0.85);
+}
+.nav-link {
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #5eead4;
+}
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border: 2px solid rgba(56, 189, 248, 0.8);
+  border-radius: 9999px;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: transform 0.1s ease, background 0.2s ease, width 0.2s ease, height 0.2s ease;
+}
+button:hover,
+a:hover {
+  cursor: none;
+}
+.particle {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(18px);
+  opacity: 0.6;
+  animation: drift 10s ease-in-out infinite alternate;
+}
+.particle--1 {
+  width: 120px;
+  height: 120px;
+  background: rgba(56, 189, 248, 0.35);
+  top: 10%;
+  left: 15%;
+}
+.particle--2 {
+  width: 220px;
+  height: 220px;
+  background: rgba(20, 184, 166, 0.18);
+  top: 35%;
+  right: 10%;
+}
+.particle--3 {
+  width: 180px;
+  height: 180px;
+  background: rgba(59, 130, 246, 0.24);
+  bottom: 10%;
+  left: 45%;
+}
+@keyframes drift {
+  to { transform: translateY(24px) translateX(18px); }
+}
+section, aside, div, form, article {
+  scroll-margin-top: 120px;
+}
+@media (max-width: 768px) {
+  .particle { display: none; }
+  .custom-cursor { display: none; }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ocean Nexus is a premium futuristic platform with dashboard analytics, role management, and secure workflows." />
+    <title>{{ title }}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body class="bg-slate-950 text-slate-100 selection:bg-cyan-400 selection:text-slate-950">
+    <div id="gradient-bg" class="fixed inset-0 pointer-events-none -z-10"></div>
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+      <div class="particle particle--1"></div>
+      <div class="particle particle--2"></div>
+      <div class="particle particle--3"></div>
+    </div>
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/40 border-b border-white/10">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-3xl bg-cyan-500/20 border border-cyan-300/20 backdrop-blur-xl flex items-center justify-center text-cyan-200 font-semibold">ON</div>
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-cyan-300/80">Ocean Nexus</p>
+            <p class="text-xs text-slate-400">Premium AI-driven platform</p>
+          </div>
+        </div>
+        <div class="hidden sm:flex items-center gap-4 text-sm text-slate-300">
+          <a href="/landing" class="nav-link">Home</a>
+          <a href="/dashboard" class="nav-link">Dashboard</a>
+          <a href="/analytics" class="nav-link">Analytics</a>
+          <a href="/admin" class="nav-link">Admin</a>
+          <button id="theme-toggle" class="rounded-full border border-white/10 bg-white/5 px-4 py-2 transition hover:bg-white/10">Dark/Light</button>
+        </div>
+      </nav>
+    </header>
+    <main class="mx-auto max-w-7xl px-6 py-10">
+      {% block content %}{% endblock %}
+    </main>
+    <footer class="mx-auto max-w-7xl px-6 py-10 text-center text-sm text-slate-500">
+      <p>© 2026 Ocean Nexus — Designed for premium performance, security, and immersive user experiences.</p>
+    </footer>
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>

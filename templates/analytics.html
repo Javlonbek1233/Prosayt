@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="space-y-8">
+  <div class="rounded-[2rem] border border-white/10 bg-slate-950/80 p-8 backdrop-blur-xl shadow-2xl shadow-cyan-500/10">
+    <h2 class="text-3xl font-semibold text-white">Analytics overview</h2>
+    <p class="mt-3 text-slate-400">Deep insights, charts, and performance metrics for your premium platform.</p>
+    <div class="mt-8 grid gap-6 lg:grid-cols-3">
+      <div class="glass-card">
+        <p class="text-sm text-slate-400">Revenue</p>
+        <p class="mt-3 text-3xl font-semibold text-white">$32.9K</p>
+      </div>
+      <div class="glass-card">
+        <p class="text-sm text-slate-400">Visitors</p>
+        <p class="mt-3 text-3xl font-semibold text-white">24.4K</p>
+      </div>
+      <div class="glass-card">
+        <p class="text-sm text-slate-400">Retention</p>
+        <p class="mt-3 text-3xl font-semibold text-white">89%</p>
+      </div>
+    </div>
+  </div>
+  <div class="grid gap-6 lg:grid-cols-2">
+    <div class="rounded-[2rem] border border-white/10 bg-slate-950/80 p-8 backdrop-blur-xl shadow-2xl shadow-cyan-500/10">
+      <h3 class="text-xl font-semibold text-white">Performance charts</h3>
+      <div class="mt-6 h-72 rounded-3xl bg-slate-900/80"></div>
+    </div>
+    <div class="rounded-[2rem] border border-white/10 bg-slate-950/80 p-8 backdrop-blur-xl shadow-2xl shadow-cyan-500/10">
+      <h3 class="text-xl font-semibold text-white">Traffic sources</h3>
+      <div class="mt-6 h-72 rounded-3xl bg-slate-900/80"></div>
+    </div>
+  </div>
+</div>
+{% endblock %}
